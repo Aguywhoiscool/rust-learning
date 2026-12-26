@@ -1,0 +1,1 @@
+C:\Users\jacob\OneDrive\Documents\coding\ projects\rust-learning\projects\hello_cargo\target\debug\hello_cargo.exe: C:\Users\jacob\OneDrive\Documents\coding\ projects\rust-learning\projects\hello_cargo\src\main.rs
